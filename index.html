@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Whitney & Mesharck - 1 Year 💗</title>
+<style>
+body{margin:0;font-family:'Comic Sans MS',cursive;background:#fff0f5;text-align:center;color:#5b2a3a}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px;background:linear-gradient(#ffd6e8,#fff0f5)}
+.hero h1{font-size:40px;margin:10px;line-height:1.1}
+.hero img{width:280px;height:280px;object-fit:cover;border-radius:50%;border:6px solid white;box-shadow:0 10px 25px pink}
+.btn{background:#ff4d8d;color:white;border:none;padding:15px 25px;border-radius:30px;font-size:18px;cursor:pointer}
+.card{background:white;margin:20px;padding:20px;border-radius:20px;box-shadow:0 5px 20px #ffc0d9;max-width:520px;margin-left:auto;margin-right:auto}
+.card img{width:100%;border-radius:15px;object-fit:cover}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gallery img{height:180px}
+.heart{font-size:40px;animation:beat 1s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.3)}}
+.funny{border:3px dashed #ff4d8d}
+</style>
+</head>
+<body>
+
+<!-- MUSIC BUTTON -->
+<div style="position:fixed;top:15px;right:15px;z-index:1000;text-align:center">
+<button onclick="playSong()" style="background:#ff4d8d;color:white;border:none;padding:12px 18px;border-radius:30px;font-size:14px;cursor:pointer;box-shadow:0 5px 15px pink">▶️ Play Our Song: Beg For It 💗</button>
+</div>
+<div id="musicBox" style="display:none;position:fixed;bottom:10px;right:10px;z-index:1000">
+<iframe id="songFrame" width="300" height="170" src="" allow="autoplay"></iframe>
+</div>
+<script>
+function playSong(){
+document.getElementById('musicBox').style.display='block';
+document.getElementById('songFrame').src='https://www.youtube.com/embed/HYzDOLqw49E?autoplay=1&loop=1&playlist=HYzDOLqw49E';
+}
+</script>
+
+<div class="hero">
+<div class="heart">💗</div>
+<p>Happy 1 Year Anniversary</p>
+<img src="photo1.jpg">
+<h1>Whitney<br>&<br>Mesharck</h1>
+<p>365 days of everything being fun with you 🦖💗</p>
+<p style="font-size:14px">👆 Press play before you scroll 🥹</p>
+<button class="btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Click for your surprise ↓</button>
+<p>Made with love, by your Shosh</p>
+</div>
+
+<div class="card">
+<h2>📸 Our Year In Photos</h2>
+<p>Everything we do is fun - literally everything!</p>
+<div class="gallery">
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+<img src="photo4.jpg">
+</div>
+<p><b>Us:</b> Cute, funny, chaotic, obsessed 😂💗</p>
+</div>
+
+<div class="card funny">
+<h2>😂 FUNNY MOMENT - DO NOT LAUGH!</h2>
+<img src="photo5.jpg">
+<p><b>Mesharck:</b> "I don't wear lip gloss"</p>
+<p><b>Also Mesharck:</b> 👄✨💅</p>
+<p>See? Everything we do is fun because YOU are like this 😂💗</p>
+</div>
+
+<div class="card">
+<h2>💗 5 Reasons It's You</h2>
+<p>1. You make boring days fun</p>
+<p>2. You laugh at my dumb jokes</p>
+<p>3. You are my best friend + my person</p>
+<p>4. One year later, I still get butterflies</p>
+<p>5. Everything we do is fun - because it's with you</p>
+</div>
+
+<div class="card">
+<h2>😂 Funny Quiz - For Mesharck Only!</h2>
+<p>Who is funnier in this relationship?</p>
+<button class="btn" onclick="alert('Correct answer: Whitney, obviously 😌💗')">Whitney</button><br><br>
+<button class="btn" onclick="alert('
