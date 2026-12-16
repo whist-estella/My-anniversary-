@@ -20,7 +20,6 @@ body{margin:0;font-family:'Comic Sans MS',cursive;background:#fff0f5;text-align:
 </head>
 <body>
 
-<!-- MUSIC BUTTON -->
 <div style="position:fixed;top:15px;right:15px;z-index:1000;text-align:center">
 <button onclick="playSong()" style="background:#ff4d8d;color:white;border:none;padding:12px 18px;border-radius:30px;font-size:14px;cursor:pointer;box-shadow:0 5px 15px pink">▶️ Play Our Song: Beg For It 💗</button>
 </div>
@@ -37,7 +36,7 @@ document.getElementById('songFrame').src='https://www.youtube.com/embed/HYzDOLqw
 <div class="hero">
 <div class="heart">💗</div>
 <p>Happy 1 Year Anniversary</p>
-<img src="photo1.jpg">
+<img src="Snapchat-1809661541.jpg">
 <h1>Whitney<br>&<br>Mesharck</h1>
 <p>365 days of everything being fun with you 🦖💗</p>
 <p style="font-size:14px">👆 Press play before you scroll 🥹</p>
@@ -49,17 +48,17 @@ document.getElementById('songFrame').src='https://www.youtube.com/embed/HYzDOLqw
 <h2>📸 Our Year In Photos</h2>
 <p>Everything we do is fun - literally everything!</p>
 <div class="gallery">
-<img src="photo1.jpg">
-<img src="photo2.jpg">
-<img src="photo3.jpg">
-<img src="photo4.jpg">
+<img src="Snapchat-1809661541.jpg">
+<img src="IMG-20261206-WA0036.jpg">
+<img src="IMG-20261216-WA0198.jpg">
+<img src="Screenshot_20261216_204136_WhatsApp.jpg">
 </div>
 <p><b>Us:</b> Cute, funny, chaotic, obsessed 😂💗</p>
 </div>
 
 <div class="card funny">
 <h2>😂 FUNNY MOMENT - DO NOT LAUGH!</h2>
-<img src="photo5.jpg">
+<img src="Screenshot_20261216_204136_WhatsApp.jpg">
 <p><b>Mesharck:</b> "I don't wear lip gloss"</p>
 <p><b>Also Mesharck:</b> 👄✨💅</p>
 <p>See? Everything we do is fun because YOU are like this 😂💗</p>
@@ -78,4 +77,31 @@ document.getElementById('songFrame').src='https://www.youtube.com/embed/HYzDOLqw
 <h2>😂 Funny Quiz - For Mesharck Only!</h2>
 <p>Who is funnier in this relationship?</p>
 <button class="btn" onclick="alert('Correct answer: Whitney, obviously 😌💗')">Whitney</button><br><br>
-<button class="btn" onclick="alert('
+<button class="btn" onclick="alert('Wrong! Try again, cutie 😂')">Mesharck</button>
+</div>
+
+<div class="card" id="letter">
+<h2>💌 A Little Letter For You</h2>
+<p>Hi Mesharck,</p>
+<p>It's been a year. A whole year of laughing, doing dumb stuff, and having fun in everything we do.</p>
+<p>Thank you for being you. For being my favourite person, my safe place, and my funniest friend.</p>
+<p>I don't want a perfect year. I want many more silly, cute, chaotic years with you.</p>
+<p><b>Happy Anniversary, my love.</b></p>
+<p>- Your Shosh, Whitney 💗🦖</p>
+</div>
+
+<div style="padding:30px">
+<p>365 days down... forever to go? 🥹💗</p>
+<button class="btn" onclick="alert('Mesharck, you are stuck with me now! 💗')">Click if you love me →</button>
+</div>
+
+<script>
+setInterval(()=>{
+let h=document.createElement('div');
+h.innerHTML='💗';h.style.position='fixed';h.style.left=Math.random()*90+'vw';h.style.top='-20px';h.style.fontSize='20px';
+document.body.appendChild(h);
+let t=0;let fall=setInterval(()=>{t+=2;h.style.top=t+'px';if(t>window.innerHeight){clearInterval(fall);h.remove()}},20)
+},1500)
+</script>
+</body>
+</html>
